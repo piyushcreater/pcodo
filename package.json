@@ -1,0 +1,12 @@
+{
+  "name": "download-page",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Clean download page: index.html + style.css + script.js, with a zero-dependency local server.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

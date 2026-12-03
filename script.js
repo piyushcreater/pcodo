@@ -56,8 +56,8 @@
      ===================================================================== */
   const DEMO_APPS = [
     {
-      name: 'Demo app',
-      file: 'files/demo-app.apk',
+      name: 'Lora App',
+      file: '',
       version: '1.0.0',
       size: '310 B',
       date: '2026-11-30',
@@ -67,13 +67,13 @@
 
   const DEMO_FILES = [
     {
-      name: 'Intro video',
-      file: 'files/intro-video.mp4',
+      name: 'Panchayat.S05',
+      file: 'https://pixeldrain.dev/u/Eo6T41u7',
       type: 'video',
-      size: '99 KB',
+      size: '9.5 GB',
       date: '2026-12-02',
       featured: true,
-      description: 'Five-second test clip. Use the info button to preview it before downloading.'
+      description: 'panchayat season 5 dowlode hd qulity .'
     },
     {
       name: 'How to use this page',
